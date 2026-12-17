@@ -30,3 +30,10 @@ Includes **25 free daily calls** with no API key required. All-Access Stripe sub
 
 ## Companion Web Suite
 - [EU E-Invoice Workbench](https://sente.in) · [DMARC Monitor](https://dmarc.sente.in) · [ISO 20022 Converter](https://iso.sente.in) · [Filing Alerts](https://alerts.sente.in) · [B2B Calculators](https://calc.sente.in)
+
+## Try Online on Glama MCP Directory & One-Click Claude Connect
+
+[![Sente MCP connector](https://glama.ai/mcp/connectors/in.sente/rlab-tools/badges/score.svg)](https://glama.ai/mcp/connectors/in.sente/rlab-tools) [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sente&connectorUrl=https%3A%2F%2Fmcp.sente.in%2Fmcp)
+
+- Browse all 12 tools and check live uptime / TDQS quality score on the [Glama MCP Connector listing](https://glama.ai/mcp/connectors/in.sente/rlab-tools).
+- Test tools interactively online via [Glama MCP Inspector](https://glama.ai/mcp/inspector) or directly at [https://mcp.sente.in](https://mcp.sente.in).
