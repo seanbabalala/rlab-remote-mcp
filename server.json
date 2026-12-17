@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "works.rlab/deterministic-tools-mcp",
+  "description": "12 deterministic compliance, finance, banking, security, and regulatory filing tools over Streamable HTTP MCP by rlab.works.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sente.in/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/seanbabalala/rlab-remote-mcp",
+    "source": "github"
+  }
+}
