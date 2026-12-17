@@ -1,5 +1,7 @@
 # rlab.works Remote MCP Server (`https://mcp.sente.in/mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seanbabalala-rlab-remote-mcp-af0391a7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seanbabalala-rlab-remote-mcp-af0391a7)
+
 Direct **Streamable HTTP MCP** server hosting **12 deterministic B2B compliance, financial, security, and public-filing tools** on Cloudflare Workers — built by **[rlab.works](https://rlab.works)**.
 
 ## Connect in 10 Seconds (Claude Desktop, Cursor, Windsurf, VS Code)
