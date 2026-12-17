@@ -1,16 +1,18 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "works.rlab/deterministic-tools-mcp",
-  "description": "12 deterministic compliance, finance, banking, security, and regulatory filing tools over Streamable HTTP MCP by rlab.works.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "in.sente/rlab-tools",
+  "title": "rlab.works Compliance, Banking & Regulatory MCP",
+  "description": "12 deterministic EU e-invoice, ISO 20022, DMARC, SEC EDGAR & WCAG tools by rlab.works.",
   "version": "1.0.0",
+  "websiteUrl": "https://mcp.sente.in",
+  "repository": {
+    "url": "https://github.com/seanbabalala/rlab-remote-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://mcp.sente.in/mcp"
     }
-  ],
-  "repository": {
-    "url": "https://github.com/seanbabalala/rlab-remote-mcp",
-    "source": "github"
-  }
+  ]
 }
