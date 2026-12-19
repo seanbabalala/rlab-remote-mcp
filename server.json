@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "in.sente/rlab-tools",
-  "title": "rlab.works Compliance, Banking & Regulatory MCP",
-  "description": "12 deterministic EU e-invoice, ISO 20022, DMARC, SEC EDGAR & WCAG tools by rlab.works.",
+  "title": "Sente Remote MCP — EU Compliance, Banking & Regulatory (by rlab.works)",
+  "description": "13 deterministic EU e-invoice, Peppol SML/SMP, ISO 20022, DMARC, SEC EDGAR & WCAG tools by Sente (rlab.works).",
   "version": "1.0.0",
   "websiteUrl": "https://mcp.sente.in",
   "repository": {
