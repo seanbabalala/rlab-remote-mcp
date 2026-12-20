@@ -1,6 +1,6 @@
 # Sente Remote MCP Server (`https://mcp.sente.in/mcp`)
 
-Direct **Streamable HTTP MCP** server hosting **13 deterministic B2B compliance, financial, Peppol, security, and public-filing tools** on Cloudflare Workers — built by **[rlab.works](https://rlab.works)**.
+Direct **Streamable HTTP MCP** server hosting **14 deterministic B2B compliance, financial, Peppol, store intelligence, security, and public-filing tools** on Cloudflare Workers — built by **[rlab.works](https://rlab.works)**.
 
 ## Connect in 10 Seconds — No API Key Required (25 Free Calls/Day)
 
@@ -33,7 +33,8 @@ Once you subscribe to **Sente All-Access** (`$24/mo` or `$199/yr`) or a **$9 30-
 }
 ```
 
-## 13 Included Tools
+## 14 Included Tools
+- `store_intelligence_enrich` (Live Shopify/WooCommerce/SaaS platform, theme, installed apps, GA4/GTM/Meta/TikTok pixels, public contacts, DMARC & WCAG enrichment)
 - `eu_einvoice_validate` & `eu_einvoice_generate` (XRechnung 3.0, ZUGFeRD 2.5, Factur-X 1.09, Peppol BIS 3.0)
 - `peppol_reachability_check` (Live OpenPeppol SML U-NAPTR DNS + authoritative SMP XML lookup — catches receivers omitted from Peppol Directory)
 - `eu_compliance_verify` (EC VIES VAT, GLEIF LEI, ISO 13616 IBAN Mod-97, French SIRET, German Leitweg-ID)
@@ -46,11 +47,11 @@ Once you subscribe to **Sente All-Access** (`$24/mo` or `$199/yr`) or a **$9 30-
 - `openalex_usaspending_search` (OpenAlex scholarly works & USAspending.gov federal contracts)
 
 ## Companion Web Suite
-- [EU E-Invoice Workbench](https://sente.in) · [DMARC Monitor](https://dmarc.sente.in) · [ISO 20022 Converter](https://iso.sente.in) · [Filing Alerts](https://alerts.sente.in) · [B2B Calculators](https://calc.sente.in)
+- [EU E-Invoice Workbench](https://sente.in) · [Shopify EU E-Invoice App](https://shopify.sente.in) · [DMARC Monitor](https://dmarc.sente.in) · [ISO 20022 Converter](https://iso.sente.in) · [Filing Alerts](https://alerts.sente.in) · [B2B Calculators](https://calc.sente.in)
 
-## Try Online on Glama MCP Directory & One-Click Claude Connect
+## Verified Listings & One-Click Claude Connect
 
-[![Sente MCP connector](https://glama.ai/mcp/connectors/in.sente/rlab-tools/badges/score.svg)](https://glama.ai/mcp/connectors/in.sente/rlab-tools) [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sente&connectorUrl=https%3A%2F%2Fmcp.sente.in%2Fmcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/seanbabalala/rlab-remote-mcp) [![Sente MCP connector](https://glama.ai/mcp/connectors/in.sente/rlab-tools/badges/score.svg)](https://glama.ai/mcp/connectors/in.sente/rlab-tools) [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sente&connectorUrl=https%3A%2F%2Fmcp.sente.in%2Fmcp)
 
-- Browse all 13 tools and check live uptime / TDQS quality score on the [Glama MCP Connector listing](https://glama.ai/mcp/connectors/in.sente/rlab-tools).
-- Test tools interactively online via [Glama MCP Inspector](https://glama.ai/mcp/inspector) or directly at [https://mcp.sente.in](https://mcp.sente.in).
+- Listed & verified on **[mcpservers.org](https://mcpservers.org/servers/seanbabalala/rlab-remote-mcp)** and **[Glama MCP Directory](https://glama.ai/mcp/connectors/in.sente/rlab-tools)**.
+- Test all 14 tools interactively online via [Glama MCP Inspector](https://glama.ai/mcp/inspector) or directly at [https://mcp.sente.in](https://mcp.sente.in).
