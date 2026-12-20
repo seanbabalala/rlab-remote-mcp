@@ -51,7 +51,7 @@ Once you subscribe to **Sente All-Access** (`$24/mo` or `$199/yr`) or a **$9 30-
 
 ## Verified Listings & One-Click Claude Connect
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/seanbabalala/rlab-remote-mcp) [![Sente MCP connector](https://glama.ai/mcp/connectors/in.sente/rlab-tools/badges/score.svg)](https://glama.ai/mcp/connectors/in.sente/rlab-tools) [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sente&connectorUrl=https%3A%2F%2Fmcp.sente.in%2Fmcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/seanbabalala/rlab-remote-mcp) [![Sente Repo Grade](https://grade.sente.in/badge.svg?target=seanbabalala/rlab-remote-mcp)](https://grade.sente.in/report?target=seanbabalala/rlab-remote-mcp) [![Sente MCP connector](https://glama.ai/mcp/connectors/in.sente/rlab-tools/badges/score.svg)](https://glama.ai/mcp/connectors/in.sente/rlab-tools) [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Sente&connectorUrl=https%3A%2F%2Fmcp.sente.in%2Fmcp)
 
 - Listed & verified on **[mcpservers.org](https://mcpservers.org/servers/seanbabalala/rlab-remote-mcp)** and **[Glama MCP Directory](https://glama.ai/mcp/connectors/in.sente/rlab-tools)**.
 - Test all 14 tools interactively online via [Glama MCP Inspector](https://glama.ai/mcp/inspector) or directly at [https://mcp.sente.in](https://mcp.sente.in).
